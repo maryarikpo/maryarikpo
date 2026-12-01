@@ -1,8 +1,8 @@
-[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Contact](contact.md)
+[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Usability Report](usability-report.md) | [Contact](contact.md)
 
 # Professional Experience
 
-📄 **[Download my résumé (PDF)](resume.pdf)**
+**[Download my résumé (PDF, 1 page)](resume.pdf)**
 
 ## Advisor, Student Support | Springboard | Remote (Idaho, USA)
 *Jan. 2025 to Jan. 2026*
@@ -32,11 +32,15 @@
 
 ## Certifications (LinkedIn Learning)
 
-- De-Escalating Conversations for Customer Service
-- Communicating with Emotional Intelligence
-- Building Rapport with Customers
-- Writing with Impact
+- [De-Escalating Conversations for Customer Service](https://www.linkedin.com/learning/certificates/630e6b5d120ec0f6ceba9e813d293f5955ca41220e9079c52faade0d1a824fa7)
+- [Communicating with Emotional Intelligence](https://www.linkedin.com/learning/certificates/8674e58651c61d65e6ccd3e3881e1ad6d52740ffc317304819d8f0e0aa6629b8)
+- [Building Rapport with Customers](https://www.linkedin.com/learning/certificates/bd9e1f9bd913c18909099fe723203d513121a7f55a225c32e5a028db053d05e5)
+- [Writing with Impact](https://www.linkedin.com/learning/certificates/e60aaf80df3f183e7383ce6c593a9947a415adc36110b0bb7a4fb6c5c9020760)
 
 ---
 
 **Faith link:** Serving students taught me patience and Christlike care. A kind, patient answer often mattered as much as the solution itself.
+
+---
+
+[Back to top](#) · [Home](index.md) · [Download my résumé (PDF)](resume.pdf)

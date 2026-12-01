@@ -1,10 +1,16 @@
-[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Contact](contact.md)
+[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Usability Report](usability-report.md) | [Contact](contact.md)
+
+<a id="top-of-projects"></a>
 
 # Projects
 
 Each project below shows what I did, what was hard, how I worked through it, and what I learned, both professionally and spiritually.
 
+**Jump to:** [Linux Deployment Proposal](#linux) · [SQL Database Coursework](#sql) · [Canvas Start Guide](#canvas) · [More projects](#more)
+
 ---
+
+<a id="linux"></a>
 
 ## 1. Linux Deployment Proposal
 **Course:** IT 210, Linux Fundamentals · **Role:** System administrator
@@ -20,6 +26,13 @@ I joined study groups, where classmates helped me understand what each command w
 
 ### Results
 I completed a full deployment proposal with a video demonstration of my working server, and Linux became my favorite course.
+
+### Video demonstration
+Watch me walk through the working server, including `hostnamectl` and `systemctl` checks.
+
+<div class="video"><iframe src="https://player.vimeo.com/video/1235913248" title="Video: Linux server demonstration for the PromisedLand.com deployment proposal" allow="fullscreen; picture-in-picture" allowfullscreen></iframe></div>
+
+If the video does not load, [watch it on Vimeo](https://vimeo.com/1235913248).
 
 ### Refined version (IT 497, November 2026)
 After this course's ethics discussions, I reviewed my design again and made eight refinements. I asked three questions of every part: **What could go wrong? Who would be hurt? What is the simplest fix?**
@@ -37,13 +50,17 @@ After this course's ethics discussions, I reviewed my design again and made eigh
 
 The biggest finding was a real error I missed the first time: the backup volume could never hold the data it was meant to protect.
 
-📄 **[Read the full refined proposal (PDF)](linux-proposal-refined.pdf)**
+**[Read the full refined proposal (PDF, 10 pages)](linux-proposal-refined.pdf)** · **[Watch my server demonstration video (Vimeo)](https://vimeo.com/1235913248)**
 
 ### Lessons learned
 - **Professional:** Hard skills become clear with steady practice, and asking for help is a strength, not a weakness.
 - **Spiritual:** Setting permissions taught me that access is a trust. Luke 12:48 reminds me that "unto whomsoever much is given, of him shall be much required." The more access I have to a system, the more careful and honest I need to be.
 
+[Back to project list](#top-of-projects)
+
 ---
+
+<a id="sql"></a>
 
 ## 2. SQL Database Coursework
 **Course:** IT 143, Introduction to Databases · **Role:** Student developer in SQL Server Management Studio (SSMS)
@@ -64,7 +81,11 @@ I can now query, combine, and organize data with confidence, which is a core ski
 - **Professional:** Big problems become manageable when I break them into small, testable steps.
 - **Spiritual:** 2 Nephi 28:30 teaches that the Lord gives "line upon line, precept upon precept." I learned SQL the same way, and it gave me more patience with myself when learning feels slow.
 
+[Back to project list](#top-of-projects)
+
 ---
+
+<a id="canvas"></a>
 
 ## 3. Canvas Start Guide
 **Course:** Technical Writing · **Role:** Technical writer
@@ -85,7 +106,11 @@ I produced a clear, beginner-friendly guide, and the project greatly improved ho
 - **Professional:** Good technical writing is about the reader, not the writer. Clear instructions save people time and stress.
 - **Spiritual:** Matthew 25:40 reminds me to care for "the least of these." Helping someone who feels lost, even with a simple guide, is a small way to serve like the Savior.
 
+[Back to project list](#top-of-projects)
+
 ---
+
+<a id="more"></a>
 
 ## More projects
 
@@ -97,3 +122,7 @@ I supported 80+ students per term remotely, helping those who were stressed or b
 
 ### Coming soon: IT 497 Capstone Project
 A project connecting IT and health data, to be added by Week 6.
+
+---
+
+[Back to top](#) · [Home](index.md) · [Download my résumé (PDF)](resume.pdf)

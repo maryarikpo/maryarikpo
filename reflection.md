@@ -1,4 +1,4 @@
-[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Contact](contact.md)
+[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Usability Report](usability-report.md) | [Contact](contact.md)
 
 # Keeping Christ at the Center of My Work
 
@@ -43,3 +43,7 @@ These are the signs that my faith and my work are starting to separate:
 Keeping my faith and work aligned is not something I do once. It is a daily choice, made in small moments. When Christ is at the center, my technical skills become tools for service instead of just ways to earn a living.
 
 [Read my spiritual portfolio review](portfolio-review.md)
+
+---
+
+[Back to top](#) · [Home](index.md) · [Download my résumé (PDF)](resume.pdf)

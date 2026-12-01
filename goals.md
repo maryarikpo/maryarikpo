@@ -1,4 +1,4 @@
-[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Contact](contact.md)
+[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Usability Report](usability-report.md) | [Contact](contact.md)
 
 # Professional Goals
 
@@ -16,10 +16,18 @@
 
 ## Progress updates
 
-*I will update this section each week as I make progress.*
+| Goal | Status | Progress so far |
+|---|---|---|
+| Capstone project | In progress | Refined my Linux Deployment Proposal with eight security and ethics improvements; capstone project to be added by the end of the course. |
+| Weekly reflection | On track | Completed an ethics reflection each week: Change Healthcare, Apple's photo scanning plan, AI and health data, and legal-but-unethical choices. |
+| Teamwork | On track | Completed a peer review of a classmate's AWS proposal and replied to classmates in every discussion. |
 
 ---
 
 > "Ye are laying the foundation of a great work. And out of small things proceedeth that which is great." (Doctrine and Covenants 64:33)
 
 Small, steady efforts are how I plan to reach these goals.
+
+---
+
+[Back to top](#) · [Home](index.md) · [Download my résumé (PDF)](resume.pdf)

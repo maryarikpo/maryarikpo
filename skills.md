@@ -1,4 +1,4 @@
-[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Contact](contact.md)
+[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Usability Report](usability-report.md) | [Contact](contact.md)
 
 # Skills and Competencies
 
@@ -22,3 +22,7 @@
 ---
 
 **Faith link:** I see my abilities as gifts from God to develop and use in blessing others. "For unto whomsoever much is given, of him shall be much required" (Luke 12:48).
+
+---
+
+[Back to top](#) · [Home](index.md) · [Download my résumé (PDF)](resume.pdf)

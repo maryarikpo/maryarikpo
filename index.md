@@ -1,4 +1,4 @@
-[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Contact](contact.md)
+[Home](index.md) | [Goals](goals.md) | [Skills](skills.md) | [Projects](projects.md) | [Experience](experience.md) | [Faith & Tech](faith-and-tech.md) | [Reflection](reflection.md) | [Usability Report](usability-report.md) | [Contact](contact.md)
 
 # Behind every record is a real person.
 
@@ -19,6 +19,7 @@ Now I'm bringing those two worlds together. I'm building skills in **Linux, clou
 
 - **[Projects](projects.md):** what I built, what was hard, and what I learned
 - **[Experience](experience.md):** my work history and downloadable résumé
+- **[Reflection](reflection.md):** a mental map of how my faith guides my work
 - **[Skills](skills.md)** · **[Goals](goals.md)** · **[Faith & Tech](faith-and-tech.md)** · **[Contact](contact.md)**
 
 ## Why I do this work
@@ -26,3 +27,7 @@ Now I'm bringing those two worlds together. I'm building skills in **Linux, clou
 > "When ye are in the service of your fellow beings ye are only in the service of your God." (Mosiah 2:17)
 
 I see my skills as gifts to use in blessing others. Every system I support and every dataset I touch represents real people, and I want to serve them well.
+
+---
+
+[Back to top](#) · [Home](index.md) · [Download my résumé (PDF)](resume.pdf)
