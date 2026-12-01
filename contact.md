@@ -6,7 +6,7 @@ I'd love to connect with employers, mentors, and classmates.
 
 - **Email:** [mary.aarikpo@gmail.com](mailto:mary.aarikpo@gmail.com)
 - **LinkedIn:** [linkedin.com/in/mary-arikpo](https://www.linkedin.com/in/mary-arikpo/)
-- **GitHub:** [My GitHub profile]({{ site.github.owner_url }})
+- **GitHub:** [github.com/maryarikpo/maryarikpo](https://github.com/maryarikpo/maryarikpo)
 
 ---
 
