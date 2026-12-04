@@ -77,6 +77,23 @@ I broke each query into small parts and tested them one piece at a time. I drew 
 ### Results
 I can now query, combine, and organize data with confidence, which is a core skill for health data analysis.
 
+### Sample of my work
+This is the kind of query I wrote in SSMS: a `LEFT JOIN` that lists every customer and their orders, including customers with no orders yet.
+
+```sql
+SELECT c.CustomerID,
+       c.FirstName,
+       c.LastName,
+       COUNT(o.OrderID) AS TotalOrders
+FROM   Customers AS c
+LEFT JOIN Orders AS o
+       ON c.CustomerID = o.CustomerID
+GROUP BY c.CustomerID, c.FirstName, c.LastName
+ORDER BY TotalOrders DESC;
+```
+
+Learning when to use `LEFT JOIN` instead of `INNER JOIN` was my biggest challenge: an `INNER JOIN` here would quietly leave out customers with no orders.
+
 ### Lessons learned
 - **Professional:** Big problems become manageable when I break them into small, testable steps.
 - **Spiritual:** 2 Nephi 28:30 teaches that the Lord gives "line upon line, precept upon precept." I learned SQL the same way, and it gave me more patience with myself when learning feels slow.
@@ -102,6 +119,14 @@ I drew on my years at Springboard, where I explained processes to stressed stude
 ### Results
 I produced a clear, beginner-friendly guide, and the project greatly improved how I organize ideas and explain technical tasks.
 
+### Sample from my guide
+**Getting started on your Canvas Dashboard**
+1. Log in to Canvas. Your **Dashboard** shows a card for each of your courses.
+2. Click a course card to open that course's home page.
+3. Select **Modules** to see your weekly lessons and assignments in order.
+4. Check the **To Do** list on the right side to see what is due next.
+5. Use **Inbox** in the left menu to message your instructor.
+
 ### Lessons learned
 - **Professional:** Good technical writing is about the reader, not the writer. Clear instructions save people time and stress.
 - **Spiritual:** Matthew 25:40 reminds me to care for "the least of these." Helping someone who feels lost, even with a simple guide, is a small way to serve like the Savior.
@@ -120,8 +145,12 @@ I researched, wrote, and hosted a podcast on medical technology, learning how di
 ### Student Support at Springboard (Mentor and Advisor, 2022 to 2026)
 I supported 80+ students per term remotely, helping those who were stressed or behind stay on track and reach their academic goals. I learned that listening first and responding with patience matters as much as the solution itself.
 
-### Coming soon: IT 497 Capstone Project
-A project connecting IT and health data, to be added by Week 6.
+### Next: a health data project
+My next project will analyze a public, de-identified health dataset with SQL and Python and publish the results here. To show that behind every record is a real person, I will:
+- Use only de-identified or public data, and never try to identify individuals.
+- Report results in groups large enough that no one can be singled out.
+- Explain what each number means for real people, not just the statistic.
+- Be honest about the limits of the data, including what it cannot prove.
 
 ---
 

@@ -18,9 +18,19 @@
 
 | Goal | Status | Progress so far |
 |---|---|---|
-| Capstone project | In progress | Refined my Linux Deployment Proposal with eight security and ethics improvements; capstone project to be added by the end of the course. |
-| Weekly reflection | On track | Completed an ethics reflection each week: Change Healthcare, Apple's photo scanning plan, AI and health data, and legal-but-unethical choices. |
-| Teamwork | On track | Completed a peer review of a classmate's AWS proposal and replied to classmates in every discussion. |
+| Capstone project | Completed, and evolved | Refined my Linux Deployment Proposal with eight security and ethics improvements. My health data project is now my next goal (see [Projects](projects.md)). |
+| Weekly reflection | Completed | Completed an ethics reflection each week: Change Healthcare, Apple's photo scanning plan, AI and health data, and legal-but-unethical choices. |
+| Teamwork | Completed | Completed a peer review of a classmate's AWS proposal and replied to classmates in every discussion. |
+
+## My goals beyond IT 497
+
+| Goal | Measure | Target date |
+|---|---|---|
+| **Health data project:** analyze a public, de-identified health dataset with SQL and Python | Published on this portfolio with an ethics and privacy note | March 31, 2027 |
+| **Find a mentor** in health data or epidemiology | Connect on LinkedIn and meet once a month | February 28, 2027 |
+| **Data certification:** Google Data Analytics Professional Certificate | Study 5 hours a week; certificate added to Experience page | June 30, 2027 |
+| **Keep my portfolio alive** | Add one new project, skill, or reflection | First Sunday of every month |
+| **Grow as a disciple:** pray before each work or study session and serve with my skills | Weekly Sunday review; help one person a month with technology | Ongoing, starting December 2026 |
 
 ---
 

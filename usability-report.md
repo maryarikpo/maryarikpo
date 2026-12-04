@@ -71,14 +71,14 @@ Because users do not always notice problems like low contrast or how a page beha
 - Regrouped my spiritual materials under my three principles: Integrity, Faith and Trust in the Lord, and Service.
 - Added missing materials: Proverbs 3:5–6, 3 Nephi 13:19–22, "Hear Him," Hymn 1005, and my Golden Rule reflection.
 - Filled in the Goals progress table.
-- Linked all four LinkedIn Learning certificates, and made my GitHub profile link fill in automatically.
+- Linked all four LinkedIn Learning certificates, and added a working link to my GitHub profile.
 
 ## 4. Results
 
 | Check | Before | After |
 |---|---|---|
 | Accessibility audit (axe-core) | Contrast failures on every page | No issues on any page |
-| Broken links | Manual GitHub link needed fixing | 0 broken links |
+| Broken links | GitHub link was a placeholder | 0 broken links |
 | Phone layout | Plain text menu, tables could stretch the page | No page runs off the screen; menu buttons wrap |
 | Multimedia | Text and PDFs only | Embedded video, mental map image, labeled downloads |
 | Section navigation | None on long pages | Jump menus and back links |

@@ -39,7 +39,11 @@
 
 ---
 
-**Faith link:** Serving students taught me patience and Christlike care. A kind, patient answer often mattered as much as the solution itself.
+## How faith shaped this work
+
+One student I supported had fallen weeks behind and was ready to withdraw. Instead of only sending the policy link, I set up a call, listened to what was really going on, and broke the remaining work into small weekly steps. I checked in each week until the student caught up and completed the program.
+
+That experience taught me what Mosiah 2:17 means in a work setting: helping one stressed person with patience is service to God. It is also why I believe that behind every record, including every support ticket, is a real person.
 
 ---
 

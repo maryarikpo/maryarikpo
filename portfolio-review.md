@@ -54,7 +54,7 @@ I reviewed the portfolio to make sure nothing too personal or sacred is shared p
 
 **Professional and spiritual integration**
 
-- [ ] Add my IT 497 capstone project with a faith link, once it is complete.
+- [x] Add my IT 497 capstone project with a faith link (refined Linux proposal), with my health data project set as my next goal.
 - [x] Fill in the Goals progress section with what I achieved for each SMART goal.
 - [x] Add a short Golden Rule reflection from my Week 5 ethics discussion to the Ethics section.
 
@@ -64,6 +64,8 @@ I reviewed the portfolio to make sure nothing too personal or sacred is shared p
 - [ ] Add screenshots of my Linux server commands and SQL query results, with alt text for accessibility.
 - [x] Link my LinkedIn Learning certificates on the Experience page.
 - [x] Ask a classmate and a family member to test the site: Can they find my résumé and one project in under 30 seconds? Can they explain my three principles after reading? Use their feedback to make one more round of changes.
+
+**Update (Week 6):** Peer feedback applied: a specific student support moment on the Experience page, SQL and Canvas samples on the Projects page, and a plan for my health data project.
 
 **Update (Week 5):** Most of these enhancements are now complete. See my [usability testing report](usability-report.md) for details.
 

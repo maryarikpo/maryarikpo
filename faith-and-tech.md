@@ -8,7 +8,7 @@ Elder David A. Bednar teaches that strands woven together make one strong rope. 
 
 ## My three guiding principles
 
-**Jump to my materials:** [Integrity](#integrity) · [Faith and trust in the Lord](#faith) · [Service](#service) · [Ethics in IT](#ethics)
+**Jump to my materials:** [Integrity](#integrity) · [Faith and trust in the Lord](#faith) · [Service](#service) · [Looking ahead](#ahead) · [Ethics in IT](#ethics)
 
 ### 1. Service
 My skills are gifts meant to bless others. IT is a service profession, whether I am supporting users, protecting data, or fixing a system.
@@ -104,6 +104,23 @@ Being trusted with data is a responsibility. I want to do careful, honest work, 
 [Back to principles](#principles)
 
 ---
+
+<a id="ahead"></a>
+
+## Looking ahead: my commitment as a disciple in IT
+
+**Casey Hurley, "Climbing Your Own Mount Sinai" (2024).**
+*My reflection:* He taught that the Lord magnifies our effort but will not do the climbing for us. My growth in Linux and SQL came the same way: the Lord helped, but I still had to put in the hours.
+
+**Elder Isaac K. Morrison, "Lessons from the Unexpected Path" (2024).**
+*My reflection:* He taught that "God's timing is perfect" and that hard circumstances can become opportunities for growth. My path from health to IT, and through months without work, was not the path I planned, but it prepared me for health data work.
+
+**My commitments going forward:**
+- Pray before each work or study session, and hold a weekly Sunday review of where I stayed aligned and where I drifted.
+- Ask three questions before every technical decision: What could go wrong? Who would be hurt? What is the simplest fix?
+- Speak up early about privacy and security gaps, even when it is uncomfortable.
+- Use my skills to serve, including helping one person each month with technology.
+- Keep learning "by study and also by faith" (D&C 88:118).
 
 <a id="ethics"></a>
 
